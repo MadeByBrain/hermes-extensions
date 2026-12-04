@@ -1,5 +1,5 @@
 name: year-wrapped
-version: 1.0.0
+version: 1.1.0
 manifest_version: 2
 api_version: 1
 requires_hermes: ">=0.22.2"
@@ -37,7 +37,7 @@ config_schema:
     description: "Entries like client=Codename. The word of the year then shows the code name instead."
   excluded_sources:
     type: list
-    default: [cron, subagent, kanban, batch, webhook, tool]
+    default: [cron, subagent, kanban, batch, webhook, tool, oneshot]
     label: "Not counted as your chats"
     description: "Sessions from these sources are written by machines, not by you. Cron runs still appear on the night crew card."
   browser_path:

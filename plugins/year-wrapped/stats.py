@@ -20,7 +20,7 @@ from typing import Iterable, Optional
 from . import manners as _m
 from . import words as _w
 
-DEFAULT_EXCLUDED_SOURCES = ("cron", "subagent", "kanban", "batch", "webhook", "tool")
+DEFAULT_EXCLUDED_SOURCES = ("cron", "subagent", "kanban", "batch", "webhook", "tool", "oneshot")
 TERMINAL_SOURCES = {"cli", "tui", "local", "oneshot", "acp"}
 # Tools that change something: running commands, writing files, editing skills, spawning work.
 BUILD_TOOLS = {"terminal", "patch", "write_file", "execute_code", "skill_manage", "delegate_task",

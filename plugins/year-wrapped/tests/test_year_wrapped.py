@@ -138,6 +138,18 @@ class Base(unittest.TestCase):
 
 
 class TestCollect(Base):
+    def test_oneshot_runs_from_scripts_are_not_you(self):
+        extra_s = [("one1", "oneshot", "claude-sonnet-5-5", ts(2026, 5, 2, 4), 2, 400, 40, 0, None, None)]
+        extra_m = [("one1", "user", "titel titel titel bitte bitte", None, ts(2026, 5, 2, 4))]
+        make_db(SESSIONS + extra_s, MESSAGES + extra_m)
+        st = self.collect()
+        self.assertIn("oneshot", stats.DEFAULT_EXCLUDED_SOURCES)
+        self.assertEqual(st.sessions, 3)
+        self.assertEqual(st.user_messages, 4)
+        self.assertNotIn("titel", dict(st.words))
+        st = self.collect(excluded=("cron", "subagent"))   # explicit setting still wins
+        self.assertEqual(st.sessions, 4)
+
     def test_counts_only_typed_text_of_people(self):
         st = self.collect()
         self.assertEqual(st.sessions, 3)              # a, b, c; cron and subagent excluded

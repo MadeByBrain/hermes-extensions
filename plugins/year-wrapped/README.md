@@ -142,7 +142,7 @@ Set with `hermes config set plugins.entries.year-wrapped.settings.<key> <value>`
 | `show_titles` | `false` | Show session titles on cards (same as `--show-titles`) |
 | `exclude_words` | `[]` | Words never shown as word of the year, for example client names |
 | `rename_words` | `[]` | Entries like `acme=Northstar`: the word of the year shows the code name instead (counts merge) |
-| `excluded_sources` | `[cron, subagent, kanban, batch, webhook, tool]` | Sources that are not you |
+| `excluded_sources` | `[cron, subagent, kanban, batch, webhook, tool, oneshot]` | Sources that are not you (`oneshot` = `hermes chat --oneshot` from scripts and pipelines) |
 | `browser_path` | empty | Chrome or Chromium for PNG. Empty = search for Chrome, Chromium, Edge, Brave or a Playwright headless shell |
 
 ## Data and privacy

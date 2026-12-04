@@ -4,6 +4,10 @@ Each entry has its own changelog and tags (`<name>-vX.Y.Z`). Release notes are t
 
 Repository: weekly compatibility check against the latest Hermes Agent release (GitHub Actions, `.github/workflows/compat.yml`), no change to any entry.
 
+## year-wrapped-v1.1.0
+
+`year-wrapped`: sessions from `hermes chat --oneshot` (scripts and pipelines) no longer count as your chats, which on scripted installs changed the word of the year, the persona and the main model; footer fits inside every card again. Details: [plugins/year-wrapped/CHANGELOG.md](plugins/year-wrapped/CHANGELOG.md).
+
 ## agent-diary-v1.0.3
 
 `agent-diary`: card numbers always match the entry text (the numbers the agent read are kept and used at save time). Details: [docs/skills/agent-diary-changelog.md](docs/skills/agent-diary-changelog.md).

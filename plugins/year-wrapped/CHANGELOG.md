@@ -1,5 +1,11 @@
 # Changelog: year-wrapped
 
+## 1.1.0
+
+- `oneshot` sessions (`hermes chat --oneshot` from scripts and pipelines) are no longer counted as your chats. They are now in the default `excluded_sources`. On a heavily scripted install they made up almost half of all chats and decided the word of the year, the persona and the main model. If you set `excluded_sources` yourself, your list still wins; add `oneshot` to it.
+- Footer on all cards fits inside the content area again (it ran about 30 px wide and touched the gold frame on the summary card).
+- 42 offline tests.
+
 ## 1.0.0
 
 First release.

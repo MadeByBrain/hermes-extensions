@@ -274,8 +274,8 @@ padding:200px 84px 210px;display:flex;flex-direction:column;position:relative;
 .muted{opacity:.82}
 .grow{flex:1}
 .foot{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;
-font:600 23px 'JetBrains Mono',ui-monospace,Menlo,monospace;opacity:.85;white-space:nowrap;line-height:1.4}
-.foot b{font-weight:800;opacity:1;font-size:30px}
+font:600 21px 'JetBrains Mono',ui-monospace,Menlo,monospace;opacity:.85;white-space:nowrap;line-height:1.4}
+.foot b{font-weight:800;opacity:1;font-size:27px}
 .foot .r{text-align:right}
 .layer{position:absolute;inset:0;pointer-events:none}
 .content{position:relative;display:flex;flex-direction:column;height:100%}
