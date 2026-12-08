@@ -4,6 +4,10 @@ Each entry has its own changelog and tags (`<name>-vX.Y.Z`). Release notes are t
 
 Repository: weekly compatibility check against the latest Hermes Agent release (GitHub Actions, `.github/workflows/compat.yml`), no change to any entry.
 
+## hermes-healthcheck-v1.0.0
+
+First release of the skill `hermes-healthcheck`: a watchdog for your Hermes server that runs outside Hermes, from the OS cron or a systemd timer. One bash script checks the gateway process, the cron ticker heartbeat (gateway up but scheduler stuck), failed cron jobs (`hermes cron doctor`), free disk space, Docker containers with a restart policy that are not running (with a note when the server just rebooted) and an optional URL. It sends one alarm when a check goes down, one when it recovers and a reminder after a configurable time, in plain words in English or German, through a command you choose (`HEALTHCHECK_ALERT_CMD`: Telegram, mail, ntfy, a file). It only reads and never restarts anything. Tested on Hermes v1.0.0.
+
 ## year-wrapped-v1.1.0
 
 `year-wrapped`: sessions from `hermes chat --oneshot` (scripts and pipelines) no longer count as your chats, which on scripted installs changed the word of the year, the persona and the main model; footer fits inside every card again. Details: [plugins/year-wrapped/CHANGELOG.md](plugins/year-wrapped/CHANGELOG.md).
