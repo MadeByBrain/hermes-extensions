@@ -25,6 +25,7 @@ Skills from a tap run through the Hermes security scan on install and are marked
 |---|---|---|
 | [agent-diary](docs/skills/agent-diary.md) | Your agent keeps a diary: every evening a short, deadpan entry about its day with you, from your local session history, plus a share card with the best line. Names stay out of the diary and off the card. Stdlib only. | 1.0.3 |
 | [hermes-healthcheck](skills/hermes-healthcheck/SKILL.md) | A watchdog for your Hermes server that runs outside Hermes (OS cron or systemd timer): gateway, cron scheduler, failed cron jobs, disk space, Docker containers that did not come back after a reboot, optional URL. One alarm when something breaks, one when it recovers, in plain words (English or German), through any channel you choose (Telegram, mail, ntfy, a file). One bash script. | 1.0.0 |
+| [n8n-ops](skills/n8n-ops/SKILL.md) | Upgrade a self-hosted n8n in Docker with a backup and a way back (workflow and credential export, volume tarball with sha256, rollback), check workflows for nodes that n8n 2.0 and 3.0 disable or remove (Execute Command, Function, Cron and more) with replacement patterns, list workflows and group failed runs through the n8n API. Standard library only, dry run by default. | 1.0.0 |
 | [zoho-one](docs/skills/zoho-one.md) | Zoho CRM, Mail and WorkDrive over REST in every Zoho region: upsert records, reply in the mail thread, upload files with a SHA-256 check. Stdlib only, no third-party gateway. | 1.0.2 |
 
 ## Plugins

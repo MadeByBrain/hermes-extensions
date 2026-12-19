@@ -4,6 +4,10 @@ Each entry has its own changelog and tags (`<name>-vX.Y.Z`). Release notes are t
 
 Repository: weekly compatibility check against the latest Hermes Agent release (GitHub Actions, `.github/workflows/compat.yml`), no change to any entry.
 
+## n8n-ops-v1.0.0
+
+First release of the skill `n8n-ops` for a self-hosted n8n that runs in Docker. `n8n_upgrade.py` upgrades a named container with a backup first (workflow and encrypted credential export, a tarball of the data volume with sha256, the container settings), recreates it on the new image with the same volume, ports and environment, waits for the health check and reads the start log for problems, and can roll back by restoring the tarball. It is a dry run until you pass `--apply` and refuses Docker Compose containers for upgrade and rollback. `n8n_ops.py readiness` scans workflows (API or exported JSON) for nodes and expressions that the n8n 2.0 and 3.0 breaking change pages remove or change, with the replacement, and marks Execute Command and Local File Trigger as disabled by default since 2.0 (not removed in 3.0). `n8n_ops.py workflows` lists workflows and `n8n_ops.py errors` groups failed executions by workflow with the last error and node. Tested against throwaway n8n containers (1.100.1 to 3.5.4 and back).
+
 ## hermes-healthcheck-v1.0.0
 
 First release of the skill `hermes-healthcheck`: a watchdog for your Hermes server that runs outside Hermes, from the OS cron or a systemd timer. One bash script checks the gateway process, the cron ticker heartbeat (gateway up but scheduler stuck), failed cron jobs (`hermes cron doctor`), free disk space, Docker containers with a restart policy that are not running (with a note when the server just rebooted) and an optional URL. It sends one alarm when a check goes down, one when it recovers and a reminder after a configurable time, in plain words in English or German, through a command you choose (`HEALTHCHECK_ALERT_CMD`: Telegram, mail, ntfy, a file). It only reads and never restarts anything. Tested on Hermes v1.0.0.
