@@ -4,6 +4,12 @@ Each entry has its own changelog and tags (`<name>-vX.Y.Z`). Release notes are t
 
 Repository: weekly compatibility check against the latest Hermes Agent release (GitHub Actions, `.github/workflows/compat.yml`), no change to any entry.
 
+## e-invoice-v1.0.0
+
+First release of the plugin `e-invoice` for EU e-invoices. An XRechnung is plain XML, and a ZUGFeRD or Factur-X invoice is a PDF with XML inside. Your agent now reads both and explains them in plain words, checks them against the EN 16931 and the German XRechnung rules (rule id, affected field, fix hint), shows them as a printable HTML page, and creates XRechnung 3.0 or EN 16931 invoices and credit notes (UBL or CII) from your data. It calculates all sums, checks its own result before it writes a file, and asks for missing tax numbers or IBANs instead of inventing them.
+
+Measured against the official KoSIT validator: 86 of 86 invoices of the official test suite accepted by both, 1,000 of 1,000 random invoices made with the plugin accepted by KoSIT, no invoice rejected by the plugin alone. What it does not catch stands in the README. Not the official validator, not tax advice, no sending over Peppol, no ZUGFeRD PDF output. No network, no model calls, standard library only. Details: [plugins/e-invoice/CHANGELOG.md](plugins/e-invoice/CHANGELOG.md).
+
 ## n8n-ops-v1.0.0
 
 First release of the skill `n8n-ops` for a self-hosted n8n that runs in Docker. `n8n_upgrade.py` upgrades a named container with a backup first (workflow and encrypted credential export, a tarball of the data volume with sha256, the container settings), recreates it on the new image with the same volume, ports and environment, waits for the health check and reads the start log for problems, and can roll back by restoring the tarball. It is a dry run until you pass `--apply` and refuses Docker Compose containers for upgrade and rollback. `n8n_ops.py readiness` scans workflows (API or exported JSON) for nodes and expressions that the n8n 2.0 and 3.0 breaking change pages remove or change, with the replacement, and marks Execute Command and Local File Trigger as disabled by default since 2.0 (not removed in 3.0). `n8n_ops.py workflows` lists workflows and `n8n_ops.py errors` groups failed executions by workflow with the last error and node. Tested against throwaway n8n containers (1.100.1 to 3.5.4 and back).

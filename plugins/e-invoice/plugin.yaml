@@ -1,0 +1,38 @@
+name: e-invoice
+version: 1.0.0
+manifest_version: 2
+api_version: 1
+requires_hermes: ">=1.1.1"
+description: "EU e-invoices for Hermes Agent: read XRechnung (UBL, CII) and ZUGFeRD / Factur-X PDFs in plain language, check them against EN 16931 and the German XRechnung rules, show them as a readable HTML page, and create valid XRechnung 3.0 or EN 16931 invoices and credit notes from structured data. Rule based, standard library only, no network, no model calls. Not the official validator and not tax advice."
+author: MadeByBrain
+license: MIT
+homepage: https://github.com/MadeByBrain/hermes-extensions/tree/main/plugins/e-invoice
+tags: [invoice, e-invoice, xrechnung, zugferd, factur-x, en16931, ubl, cii, vat, germany]
+provides_tools:
+  - einvoice_read
+  - einvoice_check
+  - einvoice_create
+  - einvoice_view
+provides_hooks: []
+config_schema:
+  language:
+    type: str
+    choices: [auto, en, de]
+    default: auto
+    label: "Text language"
+    description: "Language of messages and summaries. auto = German for German invoices and XRechnung, otherwise English."
+  max_file_mb:
+    type: int
+    default: 20
+    label: "Largest file to read (MB)"
+    description: "Files and embedded XML above this size are refused (limit 1 to 200)."
+  output_dir:
+    type: str
+    default: ""
+    label: "Output folder"
+    description: "Where created XML and HTML files are saved. Empty = <HERMES_HOME>/plugin-data/e-invoice/out. Existing files are never overwritten."
+  seller:
+    type: dict
+    default: {}
+    label: "Your seller data"
+    description: "Default seller for einvoice_create: name, street, postcode, city, country, vat_id, tax_number, contact_name, phone, email, endpoint_id. Never guessed by the plugin."
