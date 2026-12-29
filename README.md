@@ -4,6 +4,21 @@
 
 Free skills and plugins for [Hermes Agent](https://github.com/NousResearch/hermes-agent). MIT licensed.
 
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="plugins/e-invoice/README.md"><img src="plugins/e-invoice/docs/banner.png" alt="e-invoice: read, check and create XRechnung and ZUGFeRD invoices"></a><br><a href="plugins/e-invoice/README.md"><b>e-invoice</b></a>: read, check and create XRechnung and ZUGFeRD invoices</td>
+    <td width="50%" valign="top"><a href="plugins/writing-guard/README.md"><img src="plugins/writing-guard/docs/banner.png" alt="writing-guard: style check for every Hermes answer"></a><br><a href="plugins/writing-guard/README.md"><b>writing-guard</b></a>: style check for every Hermes answer</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="plugins/privacy-xray/README.md"><img src="plugins/privacy-xray/docs/banner.png" alt="privacy-xray: where does your data actually go?"></a><br><a href="plugins/privacy-xray/README.md"><b>privacy-xray</b></a>: where does your data actually go?</td>
+    <td width="50%" valign="top"><a href="plugins/year-wrapped/README.md"><img src="plugins/year-wrapped/docs/banner.png" alt="year-wrapped: your year with your agent as story cards"></a><br><a href="plugins/year-wrapped/README.md"><b>year-wrapped</b></a>: your year with your agent as story cards</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="plugins/manners-meter/README.md"><img src="plugins/manners-meter/docs/banner.png" alt="manners-meter: how polite are you to your agent?"></a><br><a href="plugins/manners-meter/README.md"><b>manners-meter</b></a>: how polite are you to your agent?</td>
+    <td width="50%" valign="top"><a href="docs/skills/zoho-one.md"><img src="docs/skills/zoho-one-banner.png" alt="zoho-one: Zoho CRM, Mail and WorkDrive"></a><br><a href="docs/skills/zoho-one.md"><b>zoho-one</b></a>: Zoho CRM, Mail and WorkDrive</td>
+  </tr>
+</table>
+
 The `skills/` folder is a Hermes skill tap. Add it once and every skill in it becomes searchable and installable:
 
 ```bash

@@ -2,6 +2,10 @@
 
 ![e-invoice: XRechnung, ZUGFeRD and Factur-X in plain sight. Hermes Agent plugin](docs/banner.png)
 
+![Terminal demo: an XRechnung as raw XML, the check that finds two wrong totals, and the readable page](docs/demo.gif)
+
+*Real output of v1.0.0 with an invented invoice. Typing and waiting times are shortened.*
+
 A German XRechnung is plain XML, and a ZUGFeRD or Factur-X invoice is a PDF with XML hidden inside. Nobody can read either one by eye. e-invoice gives Hermes Agent four tools for them:
 
 - **Read** an XRechnung (UBL or CII), a UBL or CII invoice or credit note, or a ZUGFeRD / Factur-X PDF and get the data plus a plain-language summary.
