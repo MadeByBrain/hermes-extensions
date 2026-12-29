@@ -2,6 +2,10 @@
 
 ![year-wrapped: story cards from your own Hermes history](docs/banner.png)
 
+![Demo: the command hermes year-wrapped, its summary and eight of the story cards](docs/demo.gif)
+
+*Real output of v1.1.0 from an invented chat history. Typing and waiting times are shortened.*
+
 Spotify has Wrapped. Your agent has a year too. `hermes year-wrapped` reads your own Hermes history and turns it into colourful story cards (1080 x 1920) you can post:
 
 | Card | What it shows |

@@ -2,6 +2,10 @@
 
 ![writing-guard: dashes, AI phrases, du and Sie. Hermes Agent plugin](docs/banner.png)
 
+![Demo: a draft with five dashes and three stock phrases, the report, and the text with the dashes replaced](docs/demo.gif)
+
+*Real results of v1.0.1 for an invented draft. The highlighting was added for the demo.*
+
 If your style rule for texts written with AI says no em dashes, no stock phrases and one form of address, models still break it. writing-guard checks the final answer of every Hermes turn against that rule before it is stored and shown:
 
 - **Dashes:** finds em and en dashes outside code, links and quotes. Optionally replaces them by rule.

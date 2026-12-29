@@ -2,6 +2,10 @@
 
 ![manners-meter: politeness count, token cost and swear jar](docs/banner.png)
 
+![Demo: the command hermes manners, its summary and the share card with the swear jar](docs/demo.gif)
+
+*Real output of v1.0.0 from an invented chat history. Typing and waiting times are shortened.*
+
 Do you say "please" and "thank you" to your agent? manners-meter counts it. It reads the messages you typed in your own Hermes history and shows:
 
 - **Politeness:** how often you said please, thanks, thank you, sorry, bitte, danke, vielen dank, por favor, gracias, merci and a few more.

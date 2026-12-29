@@ -2,6 +2,10 @@
 
 ![privacy-xray: canary trace, config audit, leak map](docs/banner.png)
 
+![Demo: create a canary person, trace where it went, and see the leak map](docs/demo.gif)
+
+*Real output of v1.0.0 on Hermes Agent v0.23.0 with a fictitious person. The chat in between is cut, typing and waiting times are shortened.*
+
 You type a client's name into Hermes. It goes to your main model, as expected. It may also go to a second vendor that writes the chat title, to a third that summarizes long chats, into `state.db`, into the logs and into a session title. None of that is visible in the chat.
 
 privacy-xray makes it visible:
